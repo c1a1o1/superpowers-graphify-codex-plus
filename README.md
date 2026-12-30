@@ -35,6 +35,8 @@ python3 scripts/graphify_impact_map.py impact /tmp/graph.json models
 python3 scripts/graphify_impact_map.py mermaid /tmp/graph.json
 ```
 
+> **More in this category:** Browse **111+ free AGENTS.md & Rules skills** (866+ total in the directory) on [Free Codex Skills](https://www.freecodexskills.top/category/agents-md-rules).
+
 ## Included Files
 
 - `AGENTS.md` — Codex rules enforcing graph-first blast-radius lookup before edits.
